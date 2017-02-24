@@ -18,7 +18,9 @@ To be able to ssh into your guest VM, you will need to allow root login (for the
 ##Building Packages
 Required reading:
 * <https://doc.pfsense.org/index.php/Developing_Packages>
+* <https://doc.pfsense.org/index.php/Package_Port_Directory_Structure>
 * <https://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/ports.html>
+
 
 To be continued...
 
